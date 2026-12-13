@@ -1,0 +1,31 @@
+QWidget { color: #f7e9cb; font: 14px "Segoe UI"; }
+QMainWindow, QDialog, QScrollArea, QWidget#page { background: #181009; }
+QScrollArea { border: none; }
+QLabel { background: transparent; }
+QLabel#brand { font: bold 30px "Georgia"; color: #ebc85c; padding: 4px; }
+QLabel#title { font: bold 18px "Georgia"; color: #ebc85c; padding: 6px; }
+QLabel#movie { font: bold 16px "Georgia"; }
+QLabel#muted { color: #cbb38c; font-size: 13px; }
+QLabel#gold { color: #ebc85c; font-weight: bold; }
+QFrame#card { background: #2a1b11; border: 1px solid #513720; border-radius: 10px; }
+QFrame#ticket { background: #f2e5c4; border-radius: 8px; }
+QFrame#ticket QLabel { color: #392317; }
+QFrame#ticket QLabel#gold { color: #902c2a; }
+QPushButton, QLineEdit, QComboBox, QAbstractSpinBox {
+    border: 1px solid #79592c; padding: 8px 11px; border-radius: 8px; background: #26190f;
+}
+QPushButton { border-radius: 15px; }
+QPushButton:hover { border-color: #efcf68; background: #46301d; }
+QPushButton#primary, QPushButton#active { background: #d3ac32; color: #211405; font-weight: bold; }
+QPushButton#primary:hover, QPushButton#active:hover { background: #eabe41; }
+QPushButton#primary:disabled { background: #60491d; color: #b6a27d; }
+QPushButton#danger { color: #fff0d6; background: #84252c; border-color: #84252c; }
+QPushButton#normal, QPushButton#vip { padding: 0; border-radius: 6px; background: #422e1a; }
+QPushButton#vip { background: #791d25; border-color: #bd9030; }
+QPushButton#normal:checked, QPushButton#vip:checked { background: #e6bd3c; color: #23170d; }
+QPushButton#normal:disabled, QPushButton#vip:disabled { background: #23160e; color: #ac916b; border-color: #3b2719; }
+QComboBox QAbstractItemView, QCalendarWidget QWidget { background: #2a1b11; selection-background-color: #774a20; }
+QScrollBar:vertical { width: 9px; background: #181009; }
+QScrollBar::handle:vertical { background: #72512a; min-height: 30px; border-radius: 4px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QToolTip { color: #281a10; background: #f5e6bf; }
